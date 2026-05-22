@@ -2,16 +2,17 @@
 -- https://github.com/NvChad/ui/blob/v3.0/lua/nvconfig.lua
 -- Please read that file to know all available options :( 
 
----@type ChadrcConfig
+-- @type ChadrcConfig
 local M = {}
 
 M.base46 = {
-	theme = "onedark",
+  theme = "catppuccin",
 
-	-- hl_override = {
-	-- 	Comment = { italic = true },
-	-- 	["@comment"] = { italic = true },
-	-- },
+  hl_override = {
+    htmlTagN = { fg = "#89b4fa" },
+    htmlEndTag = { fg = "#89b4fa" },
+    Identifier = { fg = "#89b4fa" },
+  }
 }
 
 -- M.nvdash = { load_on_startup = true }
